@@ -15,7 +15,7 @@
 
       kakaotalk = callPackage ./kakaotalk.nix {
         inherit mkWindowsApp makeDesktopIcon copyDesktopIcons;
-        wine = wineWowPackages.base;
+        wine = wineWow64Packages.base;
       };
     };
   };
